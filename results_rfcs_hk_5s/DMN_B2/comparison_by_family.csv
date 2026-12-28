@@ -1,0 +1,7 @@
+family,endurance,pset,time_budget,algorithm,mean_gap
+B2,20,3,5.0,LKH,7.3826
+B2,20,4,5.0,LKH,5.0734
+B2,20,8,5.0,LKH,9.1857
+B2,40,3,5.0,LKH,29.3256
+B2,40,4,5.0,LKH,31.5092
+B2,40,8,5.0,LKH,31.9038

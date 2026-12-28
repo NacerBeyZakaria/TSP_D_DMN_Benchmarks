@@ -1,0 +1,13 @@
+benchmark,endurance,pset,time_budget,test,group,note
+B1,20,3,5.0,skipped,,12 instances / 1 algorithms
+B1,20,4,5.0,skipped,,12 instances / 1 algorithms
+B1,20,8,5.0,skipped,,12 instances / 1 algorithms
+B1,40,3,5.0,skipped,,12 instances / 1 algorithms
+B1,40,4,5.0,skipped,,12 instances / 1 algorithms
+B1,40,8,5.0,skipped,,12 instances / 1 algorithms
+B2,20,3,5.0,skipped,,12 instances / 1 algorithms
+B2,20,4,5.0,skipped,,12 instances / 1 algorithms
+B2,20,8,5.0,skipped,,12 instances / 1 algorithms
+B2,40,3,5.0,skipped,,12 instances / 1 algorithms
+B2,40,4,5.0,skipped,,12 instances / 1 algorithms
+B2,40,8,5.0,skipped,,12 instances / 1 algorithms
